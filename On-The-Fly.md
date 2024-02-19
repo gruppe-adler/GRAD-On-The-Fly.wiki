@@ -50,7 +50,7 @@ In this phase the OPFOR commander needs to choose the spawn location for Opfor. 
 
 <img width="562" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/893d53bc-7266-46cd-b150-d5023b82764f">
 
-For your own convenience, plase use flat and non-woodland, non-urban spawn locations like fields or streets that are a good amount away from water. That way it's easier to find the barrel which is teleported with you. This also prevents spawning on top of buildings and so on.
+For your own convenience, please use flat and non-woodland, non-urban spawn locations like fields or streets that are a good amount away from water. That way it's easier to find the barrel which is teleported with you. This also prevents spawning on top of buildings and so on.
 
 The second step for the Opfor commander is to choose the final location of the barrel by picking up, moving and placing the barrel at it's final location. You can pickup the barrel via the provided interaction. The barrel is now part of your inventory. 
 
