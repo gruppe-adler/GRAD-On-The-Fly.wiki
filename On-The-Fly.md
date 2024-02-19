@@ -104,7 +104,7 @@ If you decide to buy a vehicle then this vehicle will spawn at the location of t
 
 ## GAME phase
 
-Now it's up to Opfor to defend the barrel. Blufor needs to conquer the barrel. The phase runs until one of the winning conditions is met. On the upper corner you see a timer showing the time since the GAME phase startet. It's also visible in the spectator, on the map or in inventory.
+Now it's up to Opfor to defend the barrel. Blufor needs to conquer the barrel. The phase runs until one of the winning conditions is met. On the upper corner you see a timer showing the time since the GAME phase started. It's also visible in the spectator, on the map or in inventory.
 
 ## Win Conditions
 
