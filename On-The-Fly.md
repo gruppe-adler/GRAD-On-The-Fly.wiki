@@ -14,6 +14,7 @@ On The Fly is a simple, dynamic TvT scenario for Arma Reforger, in which OPFOR h
 * Supported Maps: Everon
 * Supported OPFOR factions: USSR
 * Supported BLUFOR factions: US
+* Join in progress: not possible due to the spectator of the Reforger Lobby mod
 * Available slots (27 slots each side)
   * 5 squads on each side (Squad Lead, Medic, Automatic Rifleman, Anti-Tank, Rifleman)
   * 1 Commander and his assistant on each side
@@ -173,12 +174,54 @@ It's a good idea to buy backpacks. This will increase the amount of items that a
 
 ### Rifles
 
+<img width="988" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/8be140e8-be0a-4c48-a193-58e2db82ba89">
+
+### Machine Guns
+
+<img width="986" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/360c080d-f205-441d-8a62-215a11e02bd6">
+
+### Magazines
+
+<img width="985" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/929e41c3-0fb8-4a3a-8ba2-673c18fadd5f">
+
+### Grenades
+
+<img width="980" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/51212380-4d6f-4795-86d6-4ceade71e87c">
+
+### Launchers
+
+<img width="973" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/b98f3f9f-b622-49ab-a205-f9016a19782b">
+
+### Rockets
+
+<img width="977" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/9f634011-2dce-4376-87d8-5ac05c07dd29">
+
+### Backpacks
+
+<img width="981" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/5ef0524f-b0cb-4650-ab38-87a2df018c30">
+
+### Helicopters
+
+<img width="970" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/830f103d-7abe-4864-b551-90e04d497a2d">
+
+### Wheeled
+
+<img width="970" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/6ef15e49-7cc4-4036-9266-82f735a2d480">
+
 # Known Issues
+
+This Gamemode for Arma Reforger is still under development. Expect to experience unintended gameplay or bugs. Please give us feedback at any time and provide useful information like screenshots, logs and steps to reproduce. This will allow us to fix these issues as soon as possible. Feel free to create an GutHub issue.
 
 ## Placement Bug
 
+Probably because of a bug within vanilla Arma Reforger the objects like the barrel, the fortifications or the traffic cone have no collision after they where placed with the precision placement method (blue translucent preview). The fortifications will still block bullets but you can run through them. This is already reported to BI. If you want to prevent that and precision is not that necessary then use drag-and-drop from the inventory. In that case the placed objects will have collision.
+
 ## Mines
 
+The mines that Opfor can buy in it's shop are anti-vehicle mines. Running on them is possible. But you can let them explode if you shoot them. Then it's like a remote explosive. You only need line of sight.
+
 ## Spectator 
+
+As part of the Lobby Mod there is a Spectator which you will automatically enter. We think it's self-explanatory. With a push-to-talk hotkey like in the Lobby itself you can talk to others.
 
 <img width="956" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/a66d789f-9df5-4a3e-a88f-ce26856d1f21">
