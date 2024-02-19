@@ -125,6 +125,8 @@ The shop is available for all Blufor (Flag) and Opfor (Barrel) players. Both com
 
 The shops are only available for a certain amount of time, see the phases. Bought fortifications will be deleted from inventory if not placed after a certain period, see the phases.
 
+It's a good idea to buy backpacks. This will increase the amount of items that a player can carry.
+
 ## Opfor Shop
 
 ### Rifles
@@ -163,8 +165,9 @@ The shops are only available for a certain amount of time, see the phases. Bough
 
 <img width="1055" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/6a7507b1-33b3-4252-b793-9580b1c90b70">
 
-
 ## Blufor Shop
+
+### Rifles
 
 # Known Issues
 
