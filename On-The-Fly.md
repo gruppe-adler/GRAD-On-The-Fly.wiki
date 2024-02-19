@@ -103,7 +103,7 @@ Now it's up to Opfor to defend the barrel. Blufor needs to conquer the barrel. T
 
 ## Win Conditions
 
-There are two win conditions for Blufor, eleminating Opfor or conquering the barrel. Conquering the barrel is done by activating the smoke at the barrel. The smoke is smoking for ??? seconds while changing it's color from green to red. If the time is running up then Blufor wins, even if there are still Opfor players alive.
+There are two win conditions for Blufor, eleminating Opfor or conquering the barrel. Conquering the barrel is done by activating the smoke at the barrel. The smoke is smoking for 120 seconds while changing it's color from green to red. If the time is running up then Blufor wins, even if there are still Opfor players alive.
 
 The smoke can be disabled by Opfor any time which resets the counter.
 
@@ -120,6 +120,51 @@ Opfor has only one win condition, eliminate all Blufor players while defending t
 <img width="479" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/2419a959-7093-4c77-8e22-33c7fbc19edb">
 
 # The Shop
+
+The shop is available for all Blufor (Flag) and Opfor (Barrel) players. Both commanders hav 5000$ and all other soldiers have 200$ in their wallet (see inventory). That means that only commanders can buy vehicles, large fortifications and weapons. Players can buy smoke, grenades and ammunition. But the commander can decide to buy weapons for his teammates.
+
+The shops are only available for a certain amount of time, see the phases. Bought fortifications will be deleted from inventory if not placed after a certain period, see the phases.
+
+## Opfor Shop
+
+### Rifles
+
+<img width="1053" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/d078345d-26aa-409c-9497-aaaa58a4b058">
+
+### Machine Guns
+
+<img width="1058" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/26415c34-dc02-4a39-a8ae-d4ab926913e5">
+
+### Magazines
+
+<img width="1056" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/018ef88b-791f-45eb-bf01-7834fb1ad967">
+
+### Explosives
+
+<img width="1058" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/9a19a30f-8411-4c45-bd40-1134a38724ba">
+
+### Grenades
+
+<img width="1058" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/06dadc96-710e-423c-81e3-b22cdd7cc889">
+
+### Launchers
+
+<img width="1058" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/830843ab-674c-40e8-813b-8fa3df1cff75">
+
+### Rockets
+
+<img width="1056" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/85763113-7a71-4d2f-90fd-ac1d2ff89941">
+
+### Backpacks
+
+<img width="1053" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/7f758386-1be2-4128-8fb2-aada39c24fb0">
+
+### Fortifications
+
+<img width="1055" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/6a7507b1-33b3-4252-b793-9580b1c90b70">
+
+
+## Blufor Shop
 
 # Known Issues
 
