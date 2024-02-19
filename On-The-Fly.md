@@ -216,6 +216,14 @@ This Gamemode for Arma Reforger is still under development. Expect to experience
 
 Probably because of a bug within vanilla Arma Reforger the objects like the barrel, the fortifications or the traffic cone have no collision after they where placed with the precision placement method (blue translucent preview). The fortifications will still block bullets but you can run through them. This is already reported to BI. If you want to prevent that and precision is not that necessary then use drag-and-drop from the inventory. In that case the placed objects will have collision.
 
+## Teleport Problems
+
+It's possible that not all players will be teleported automatically. In that case the Gamemaster needs to teleport them manually. Please write an issue if that happend to you.
+
+## Map Marker Problems
+
+If some map markers does not show up like the red flag and the red circle after the OPFOR phase then please write an issue.
+
 ## Mines
 
 The mines that Opfor can buy in it's shop are anti-vehicle mines. Running on them is possible. But you can let them explode if you shoot them. Then it's like a remote explosive. You only need line of sight.
