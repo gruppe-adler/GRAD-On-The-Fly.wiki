@@ -224,11 +224,11 @@ It's possible that not all players will be teleported automatically. In that cas
 
 If some map markers does not show up like the red flag and the red circle after the OPFOR phase then please write an issue.
 
-## Mines
+# Mines
 
 The mines that Opfor can buy in it's shop are anti-vehicle mines. Running on them is possible. But you can let them explode if you shoot them. Then it's like a remote explosive. You only need line of sight.
 
-## Spectator 
+# Spectator 
 
 As part of the Lobby Mod there is a Spectator which you will automatically enter. We think it's self-explanatory. With a push-to-talk hotkey like in the Lobby itself you can talk to others.
 
