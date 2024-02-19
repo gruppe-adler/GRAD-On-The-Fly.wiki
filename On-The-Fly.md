@@ -16,7 +16,9 @@ On The Fly is a simple, dynamic TvT scenario for Arma Reforger, in which OPFOR h
   * [Coalition Squad Interface](https://reforger.armaplatform.com/workshop/5B0D1E4380971EBD-CoalitionSquadInterface) for better situational awareness
 
 ## How to play OTF?
+
 At minimum you need two players to be slotted in, OPFOR commander and BLUFOR commander, because these roles have special abilities and are needed to get the game started.
+
 The gamemode consists of 4 phases: GAMEMASTER, OPFOR, BLUFOR, GAME. GAMEMASTER, OPFOR and BLUFOR are combined with a countdown from 5 min to 0. This should help to hurry and not to waste any time in preparation. It's not a hard limit and nothing will happen if the time is running down except an alarm sound and the digits becoming red. In the GAME phase the is no countdown but a timer showing the time since the GAME phase started.
 
 ### GAMEMASTER phase
