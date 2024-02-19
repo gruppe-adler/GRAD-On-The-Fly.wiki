@@ -1,6 +1,8 @@
 # What is 'On The Fly'?
 On The Fly is a simple, dynamic TvT scenario for Arma Reforger, in which OPFOR has to defend a metal barrel while BLUFOR has to capture it.
 
+![V7O68kb](https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/4f477cb2-fd86-474f-8910-15e90c6cb8c4)
+
 # Gamemode details
 * Mod in Arma Reforger Workshop [On The Fly](https://reforger.armaplatform.com/workshop/5EE0938694A39CFB-GRADOnTheFly)
 * Supported Maps: Everon
