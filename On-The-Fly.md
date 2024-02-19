@@ -31,7 +31,7 @@ In this phase the OPFOR commander needs to choose the spawn location for Opfor. 
 
 ## BLUFOR phase
 
-## GAME PHASE
+## GAME phase
 
 ## Win Conditions
 
