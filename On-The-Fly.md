@@ -126,7 +126,7 @@ Opfor has only one win condition, eliminate all Blufor players while defending t
 
 # The Shop
 
-The shop is available for all Blufor (Flag) and Opfor (Barrel) players. Both commanders hav 5000$ and all other soldiers have 200$ in their wallet (see inventory). That means that only commanders can buy vehicles, large fortifications and weapons. Players can buy smoke, grenades and ammunition. But the commander can decide to buy weapons for his teammates.
+The shop is available for all Blufor (Flag) and Opfor (Barrel) players. Both commanders have 5000$ and all other soldiers have 200$ in their wallet (see inventory). That means that only commanders can buy vehicles, large fortifications and weapons. Players can buy smoke, grenades and ammunition. But the commander can decide to buy weapons for his teammates.
 
 The shops are only available for a certain amount of time, see the phases. Bought fortifications will be deleted from inventory if not placed after a certain period, see the phases.
 
