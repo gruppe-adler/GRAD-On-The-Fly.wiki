@@ -55,6 +55,8 @@ The final step for the commander is to end the OPFOR phase by executing the 'Fin
 
 The barrel has an additional interaction point to allow accessing a shop for weapons and fortifications. See 'The Shop' for more details. The shop items can be purchased from the start of the OPFOR phase until 5 minutes after the GAME phase started. In the upper right corner you see your current balance. The Opfor commander starts with 5000$ and every other soldier with 200$.
 
+<img width="562" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/dcfe5ac8-0e4a-49a9-91f2-0f5dc9bfa820">
+
 <img width="1061" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/62180f86-9e4a-468a-a693-5f85fc2b03ed">
 
 You can also buy sandbag fortifications. They becoming part of your inventory and can be placed like the barrel. Keep in mind that you can rotate the placing while in previce placing mode with 4 and 6 on numpad.
