@@ -1,9 +1,11 @@
 # What is 'On The Fly'?
+
 On The Fly is a simple, dynamic TvT scenario for Arma Reforger, in which OPFOR has to defend a metal barrel while BLUFOR has to capture it.
 
 ![V7O68kb](https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/4f477cb2-fd86-474f-8910-15e90c6cb8c4)
 
 # Gamemode details
+
 * Mod in Arma Reforger Workshop [On The Fly](https://reforger.armaplatform.com/workshop/5EE0938694A39CFB-GRADOnTheFly)
 * Supported Maps: Everon
 * Supported OPFOR factions: USSR
@@ -21,16 +23,22 @@ On The Fly is a simple, dynamic TvT scenario for Arma Reforger, in which OPFOR h
 
 At minimum you need two players to be slotted in, OPFOR commander and BLUFOR commander, because these roles have special abilities and are needed to get the game started.
 
+<img width="1082" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/c43adc5a-075b-4140-9fda-359add3b85a7">
+
 Both factions spawn near the airfield in the north of everon, marked on the map. Later they will be teleported to their start locations.
+
+<img width="403" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/7b95da1a-60ca-4682-b086-04c67dccb027">
 
 The gamemode consists of 4 phases: GAMEMASTER, OPFOR, BLUFOR and GAME. GAMEMASTER, OPFOR and BLUFOR are combined with a countdown from 5 min to 0. This should help to hurry and not to waste any time in preparation. It's not a hard limit and nothing will happen if the time is running down except an alarm sound and the digits becoming red. In the GAME phase there is no countdown but a timer showing the time since the GAME phase started.
 
 ## GAMEMASTER phase
+
 This phase has a preparation purpose only. The players can't do anything meaningful to progress the gamemode. An admin needs to enter the Gamemaster Mode to advance to the next phase by pressing the dedicated button.
 
 <img width="412" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/432b96fa-945e-4c24-be8d-5362be41f329">
 
 ## OPFOR phase
+
 In this phase the OPFOR commander needs to choose the spawn location for Opfor. He does that by opening the map and creating a non-private custom marker (double-click on the map and choose custom marker on the top) with the text 'opfor' (not case-sensitive). This will immediately teleport all Opfor players to that location.
 
 <img width="426" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/a6aa1389-f955-4718-bd13-d3156c33cefa">
@@ -59,17 +67,57 @@ The barrel has an additional interaction point to allow accessing a shop for wea
 
 <img width="1061" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/62180f86-9e4a-468a-a693-5f85fc2b03ed">
 
-You can also buy sandbag fortifications. They becoming part of your inventory and can be placed like the barrel. Keep in mind that you can rotate the placing while in previce placing mode with 4 and 6 on numpad.
+You can also buy sandbag fortifications. They are becoming part of your inventory and can be placed like the barrel. Keep in mind that you can rotate the placing while in precise placing mode with 4 and 6 on numpad.
 
 <img width="676" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/3364c6b3-b204-4cfe-8198-4865ff790305">
 
 Every fortification that is still in the player's inventory 10 minutes after start of the GAME phase will be deleted automatically.
 
+Once placed fortifications are still pickupable for a certain amount of time.
+
 ## BLUFOR phase
+
+In this phase it's the Blufor commanders turn for preparation. On the map every player can now see a red flag indicating the position of the barrel and a red circle indicating the 1 km spawn prevention zone. Now the Blufor commander needs to chose the Blufor spawn location like the Opfor commander did by creating a custom map marker with the text 'blufor' (not case-sensitive). This will immediately teleport all Blufor players to that location around a flag with a traffic cone. See also teleport hints under 'OPFOR phase'. With the teleport done the GAME phase starts immediately.
+
+<img width="455" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/97294af0-3751-4b02-8ac7-899e13d17384">
+
+<img width="633" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/361f8c4b-6f71-489f-8784-600a055dfbc0">
+
+The flag is not moveable. It contains a shop interaction like the Opfor barrel for purchasing weapons, ammunition and vehicles. See 'The Shop' for more details.
+
+<img width="609" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/6fea30b7-cf47-4b47-ae7c-5508ca1f6683">
+
+<img width="959" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/0bcbbb6f-989a-4e65-9786-857be86102ba">
+
+If you decide to buy a vehicle then this vehicle will spawn at the location of the traffic cone. Therefore it's a good practice to relocate the traffic cone (like the barrel or the fortifications) before spawning any vehicles. Look for an open space far away from trees and buildings on a mostly flat surface (no steep terrain).
+
+<img width="503" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/420cddf3-631f-451c-b2e2-627ea69937b2">
+
+<img width="622" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/2bd5c085-e458-486d-82ec-fe49b6a70c1c">
+
+<img width="762" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/174021ca-9feb-4a5e-8572-0d5e1ad2c0ed">
 
 ## GAME phase
 
+Now it's up to Opfor to defend the barrel. Blufor needs to conquer the barrel. The phase runs until one of the winning conditions is met. On the upper corner you see a timer showing the time since the GAME phase startet. It's also visible in the spectator, on the map or in inventory.
+
 ## Win Conditions
+
+There are two win conditions for Blufor, eleminating Opfor or conquering the barrel. Conquering the barrel is done by activating the smoke at the barrel. The smoke is smoking for ??? seconds while changing it's color from green to red. If the time is running up then Blufor wins, even if there are still Opfor players alive.
+
+The smoke can be disabled by Opfor any time which resets the counter.
+
+Opfor has only one win condition, eliminate all Blufor players while defending the barrel.
+ 
+<img width="956" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/4d57f275-1013-4fbb-b2dd-a0a68da760d5">
+
+<img width="652" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/cba317a3-db8c-4840-a343-0571e42426b2">
+
+<img width="584" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/02f246fa-4d61-4dec-b297-32694adacc8e">
+
+<img width="554" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/9079c3b9-35fc-4ab7-b1b5-61463970c39c">
+
+<img width="479" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/2419a959-7093-4c77-8e22-33c7fbc19edb">
 
 # The Shop
 
@@ -79,3 +127,6 @@ Every fortification that is still in the player's inventory 10 minutes after sta
 
 ## Mines
 
+## Spectator 
+
+<img width="956" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/a66d789f-9df5-4a3e-a88f-ce26856d1f21">
