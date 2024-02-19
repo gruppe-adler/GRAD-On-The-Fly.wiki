@@ -26,6 +26,8 @@ The gamemode consists of 4 phases: GAMEMASTER, OPFOR, BLUFOR and GAME. GAMEMASTE
 ## GAMEMASTER phase
 This phase has a preparation purpose only. The players can't do anything meaningful to progress the gamemode. An admin needs to enter the Gamemaster Mode to advance to the next phase by pressing the dedicated button.
 
+<img width="412" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/432b96fa-945e-4c24-be8d-5362be41f329">
+
 ## OPFOR phase
 In this phase the OPFOR commander needs to choose the spawn location for Opfor. He does that by opening the map and creating a non-private marker with the text 'opfor' (not case-sensitive). This will immediately teleport all Opfor players to that location.
 
