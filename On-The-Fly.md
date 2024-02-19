@@ -47,11 +47,19 @@ You can search for a nice spot to defend the barrel and place it there either by
 
 <img width="766" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/a2487034-fd97-4d64-a2c5-9599fdbb9a56">
 
-The final step for the commander is to end the OPFOR phase by executing the 'Finish Opfor Phase' interaction.
+The final step for the commander is to end the OPFOR phase by executing the 'Finish Opfor Phase' interaction (it's a hold action). This starts the BLUFOR phase. From now own the barrel can't be moved anymore.
 
 <img width="476" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/ba68899d-d00b-4a19-96a1-807e7f455453">
 
-The barrel has an additional interaction point to allow accessing a shop for weapons and fortifications. See 'The Shop' for more details. The shop items can be purchased from the start of the OPFOR phase until 5 minutes after the GAME phase started.
+The barrel has an additional interaction point to allow accessing a shop for weapons and fortifications. See 'The Shop' for more details. The shop items can be purchased from the start of the OPFOR phase until 5 minutes after the GAME phase started. In the upper right corner you see your current balance. The Opfor commander starts with 5000$ and every other soldier with 200$.
+
+<img width="1061" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/62180f86-9e4a-468a-a693-5f85fc2b03ed">
+
+You can also buy sandbag fortifications. They becoming part of your inventory and can be placed like the barrel. Keep in mind that you can rotate the placing while in previce placing mode with 4 and 6 on numpad.
+
+<img width="676" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/3364c6b3-b204-4cfe-8198-4865ff790305">
+
+Every fortification that is still in the player's inventory 10 minutes after start of the GAME phase will be deleted automatically.
 
 ## BLUFOR phase
 
@@ -64,4 +72,6 @@ The barrel has an additional interaction point to allow accessing a shop for wea
 # Known Issues
 
 ## Placement Bug
+
+## Mines
 
