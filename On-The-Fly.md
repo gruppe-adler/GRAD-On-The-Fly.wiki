@@ -29,7 +29,7 @@ This phase has a preparation purpose only. The players can't do anything meaning
 <img width="412" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/432b96fa-945e-4c24-be8d-5362be41f329">
 
 ## OPFOR phase
-In this phase the OPFOR commander needs to choose the spawn location for Opfor. He does that by opening the map and creating a non-private marker (double-click on the map and choose custom marker on the top) with the text 'opfor' (not case-sensitive). This will immediately teleport all Opfor players to that location.
+In this phase the OPFOR commander needs to choose the spawn location for Opfor. He does that by opening the map and creating a non-private custom marker (double-click on the map and choose custom marker on the top) with the text 'opfor' (not case-sensitive). This will immediately teleport all Opfor players to that location.
 
 <img width="426" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/a6aa1389-f955-4718-bd13-d3156c33cefa">
 
