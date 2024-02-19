@@ -29,7 +29,29 @@ This phase has a preparation purpose only. The players can't do anything meaning
 <img width="412" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/432b96fa-945e-4c24-be8d-5362be41f329">
 
 ## OPFOR phase
-In this phase the OPFOR commander needs to choose the spawn location for Opfor. He does that by opening the map and creating a non-private marker with the text 'opfor' (not case-sensitive). This will immediately teleport all Opfor players to that location.
+In this phase the OPFOR commander needs to choose the spawn location for Opfor. He does that by opening the map and creating a non-private marker (double-click on the map and choose custom marker on the top) with the text 'opfor' (not case-sensitive). This will immediately teleport all Opfor players to that location.
+
+<img width="426" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/a6aa1389-f955-4718-bd13-d3156c33cefa">
+
+<img width="562" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/893d53bc-7266-46cd-b150-d5023b82764f">
+
+For your own convenience, plase use flat and non-woodland, non-urban spawn locations like fields or streets that are a good amount away from water. That way it's easier to find the barrel which is teleported with you. This also prevents spawning on top of buildings and so on.
+
+The second step for the Opfor commander is to choose the final location of the barrel by picking up, moving and placing the barrel at it's final location. You can pickup the barrel via the provided interaction. The barrel is now part of your inventory. 
+
+<img width="476" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/94ae1689-8540-4bf0-a0a8-0fcad87f615a">
+
+<img width="1036" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/42693226-1d31-4751-84b9-7bc696836c2f">
+
+You can search for a nice spot to defend the barrel and place it there either by drag-and-dropping the barrel out of the inventory (this is not very precise; the barrel spawns near you) or by equipping the barrel like a weapon. This will allow to place the barrel precisely with a blue translucent placement indicator. A left click places the barrel. See Placement Bug for additional information.
+
+<img width="766" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/a2487034-fd97-4d64-a2c5-9599fdbb9a56">
+
+The final step for the commander is to end the OPFOR phase by executing the 'Finish Opfor Phase' interaction.
+
+<img width="476" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/ba68899d-d00b-4a19-96a1-807e7f455453">
+
+The barrel has an additional interaction point to allow accessing a shop for weapons and fortifications. See 'The Shop' for more details. The shop items can be purchased from the start of the OPFOR phase until 5 minutes after the GAME phase started.
 
 ## BLUFOR phase
 
@@ -38,4 +60,8 @@ In this phase the OPFOR commander needs to choose the spawn location for Opfor. 
 ## Win Conditions
 
 # The Shop
+
+# Known Issues
+
+## Placement Bug
 
