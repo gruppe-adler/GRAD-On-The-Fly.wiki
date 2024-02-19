@@ -4,6 +4,10 @@ On The Fly is a simple, dynamic TvT scenario for Arma Reforger, in which OPFOR h
 
 ![V7O68kb](https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/4f477cb2-fd86-474f-8910-15e90c6cb8c4)
 
+<img width="1018" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/f72286f4-9ae0-40ea-9bfb-a313550f83a1">
+
+<img width="1024" alt="image" src="https://github.com/gruppe-adler/GRAD-On-The-Fly/assets/50139270/57959593-82b8-4af3-ab53-a802a40a125d">
+
 # Gamemode details
 
 * Mod in Arma Reforger Workshop [On The Fly](https://reforger.armaplatform.com/workshop/5EE0938694A39CFB-GRADOnTheFly)
